@@ -1,0 +1,8 @@
+groups:
+  - name: fraud-detection
+    rules:
+      - alert: HighFraudFlagRate
+        expr: fraud_flag_rate > 0.1
+        for: 5m
+        labels:
+          severity: warning

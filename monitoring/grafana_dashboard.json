@@ -1,0 +1,13 @@
+{
+  "title": "Streaming Fraud Detection",
+  "panels": [
+    {
+      "title": "Events processed per second",
+      "type": "graph"
+    },
+    {
+      "title": "Fraud flag rate",
+      "type": "graph"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "record",
+  "name": "TransactionEvent",
+  "namespace": "fraud",
+  "fields": [
+    {"name": "transaction_id", "type": "string"},
+    {"name": "customer_id", "type": "string"},
+    {"name": "amount", "type": "double"},
+    {"name": "currency", "type": "string"},
+    {"name": "bin", "type": "int"},
+    {"name": "distance_km", "type": "int"},
+    {"name": "time_hours", "type": "int"},
+    {"name": "is_new_device", "type": "boolean"},
+    {"name": "timestamp", "type": "long"},
+    {"name": "velocity_window_count", "type": "int"}
+  ]
+}
